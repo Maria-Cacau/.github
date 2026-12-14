@@ -28,7 +28,7 @@ Feito uma única vez por máquina:
 | [Configurações](settings.md) | Cuidar das planilhas, do certificado e das atualizações |
 
 <p align="center">
-    <img width=80% alt="Tela Produtos com o resumo do período" src="images/products-period.png"/>
+    <img width=80% alt="Tela Produtos com o resumo do período" src="images/products-3-result.png"/>
 </p>
 
 ## Algo deu errado?

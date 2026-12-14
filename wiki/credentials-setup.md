@@ -1,39 +1,71 @@
 # Configurar o certificado
 
-O certificado é o arquivo que autoriza o app a acessar a planilha. Ele termina em `.json` e quem administra a planilha entrega para você.
+O certificado é o arquivo que autoriza o app a acessar a planilha. Só precisa ser feito **uma vez por computador**.
 
 > [!IMPORTANT]
-> Trate esse arquivo como uma senha: não mande em grupo nem deixe em pasta compartilhada.
+> Peça o arquivo a quem administra a planilha. Trate como uma senha: não mande em grupo nem deixe em pasta compartilhada.
 
-Só é preciso fazer isso uma vez por computador.
+- [Quando fazer](#quando-fazer)
+- [Como fazer](#como-fazer)
+- [Trocar ou remover](#trocar-ou-remover)
 
-## Como saber se falta
+<br/>
 
-O rodapé mostra **Credenciais não configuradas**, e a tela **Configurações** mostra **Nenhum certificado configurado**.
+## Quando fazer
+
+Quando o rodapé mostrar **Credenciais não configuradas**.
 
 <p align="center">
-    <img width=80% alt="Configurações sem certificado" src="images/certificate-empty.png"/>
+    <img width=80% alt="Rodapé com o aviso de credenciais não configuradas" src="images/certificate-1-status.png"/>
 </p>
+
+<br/>
 
 ## Como fazer
 
-1. No menu da esquerda, abra **Configurações**.
-2. Em **Segurança**, clique em **Selecionar certificado**.
-3. Escolha o arquivo `.json`.
+### 1. Menu > Configurações
 
-Deu certo quando o **Status** muda para **Configurado** e aparece uma **Conta**.
+<p align="center">
+    <img width=80% alt="Menu com Configurações em destaque" src="images/certificate-2-settings.png"/>
+</p>
 
-> [!TIP]
-> Essa **Conta** é um e-mail. A planilha precisa estar compartilhada com ele. Veja [o que a planilha precisa ter](sheets-setup.md#o-que-a-planilha-precisa-ter).
+### 2. Segurança > Selecionar certificado
+
+<p align="center">
+    <img width=80% alt="Botão Selecionar certificado" src="images/certificate-3-select.png"/>
+</p>
+
+### 3. Escolha o arquivo e clique em Abrir
+
+É o arquivo que termina em `.json`.
+
+<p align="center">
+    <img width=60% alt="Janela de escolha do arquivo" src="images/certificate-4-file.png"/>
+</p>
+
+### 4. Pronto
+
+O **Status** muda para **Configurado**, e o aviso some do rodapé.
+
+<p align="center">
+    <img width=80% alt="Certificado configurado" src="images/certificate-5-done.png"/>
+</p>
+
+Agora [conecte a planilha](sheets-setup.md).
+
+<br/>
 
 ## Trocar ou remover
 
-- **Trocar:** clique em **Selecionar certificado** e escolha o arquivo novo.
-- **Remover:** clique em **Limpar certificado** e confirme. O acesso à Meta também é removido.
+**Selecionar certificado** troca pelo arquivo novo. **Limpar certificado** remove o atual.
+
+<p align="center">
+    <img width=80% alt="Botões para trocar e remover o certificado" src="images/certificate-6-change.png"/>
+</p>
 
 > [!WARNING]
-> O acesso à Meta vem dentro do mesmo arquivo. Se você escolher um certificado sem os dados da Meta, o envio de vendas para de funcionar.
+> O acesso à Meta vem no mesmo arquivo. Se o certificado novo não tiver os dados da Meta, o envio de vendas para de funcionar.
 
+----
 ## Não funcionou?
-
 Veja [problemas com o certificado](errors.md#certificado).

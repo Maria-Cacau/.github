@@ -1,50 +1,106 @@
 # Conectar a planilha
 
-Aqui você diz ao app qual planilha do Google ele vai usar. Dá para conectar mais de uma e trocar quando quiser.
+Aqui você diz ao app qual planilha do Google ele vai usar.
 
-## Como conectar
+> [!CAUTION]
+> Antes, [configure o certificado](credentials-setup.md).
 
-1. Abra a planilha no navegador e copie o endereço completo.
-2. No app, abra **Configurações** e clique em **Conectar planilha**.
-3. Cole o endereço em **Link da planilha**.
-4. Em **Nome no app**, dê um nome que você reconheça, como "Pedidos 2026".
-5. Clique em **Salvar**.
+- [Quando fazer](#quando-fazer)
+- [Como fazer](#como-fazer)
+- [Usar outra planilha](#usar-outra-planilha)
+- [O que a planilha precisa ter](#o-que-a-planilha-precisa-ter)
 
-A planilha aparece na lista. Confira se ela está com a marca **Em uso**.
+<br/>
 
-Se o link estiver errado, o app avisa na hora:
+## Quando fazer
+
+Quando o rodapé mostrar **Nenhuma planilha selecionada**.
 
 <p align="center">
-    <img width=80% alt="Conectar planilha com aviso de link inválido" src="images/sheet-connect.png"/>
+    <img width=80% alt="Rodapé com o aviso de nenhuma planilha selecionada" src="images/sheet-1-status.png"/>
 </p>
 
-## Trocar, renomear ou remover
+<br/>
 
-| Para | Clique em |
-|---|---|
-| Usar outra planilha | **Usar** |
-| Mudar o nome no app | **Renomear** |
-| Tirar da lista | **Remover** |
+## Como fazer
 
-Renomear e remover mudam só o app. A planilha no Google continua igual.
+### 1. Copie o link da planilha
 
-Ao abrir, o app volta com a última planilha que estava em uso. O nome dela aparece no rodapé.
+Abra a planilha no navegador e copie o endereço completo.
+
+<p align="center">
+    <img width=80% alt="Endereço da planilha no navegador" src="images/sheet-2-link.png"/>
+</p>
+
+### 2. Menu > Configurações
+
+<p align="center">
+    <img width=80% alt="Menu com Configurações em destaque" src="images/sheet-3-settings.png"/>
+</p>
+
+### 3. Planilhas > Conectar planilha
+
+<p align="center">
+    <img width=80% alt="Botão Conectar planilha" src="images/sheet-4-connect.png"/>
+</p>
+
+### 4. Link + nome > Salvar
+
+Cole o link e dê um nome que você reconheça.
+
+<p align="center">
+    <img width=80% alt="Campos de link e nome preenchidos" src="images/sheet-5-form.png"/>
+</p>
+
+### 5. Pronto
+
+A planilha aparece na lista com a marca **Em uso**, e o nome dela fica no rodapé.
+
+<p align="center">
+    <img width=80% alt="Planilha conectada e em uso" src="images/sheet-6-done.png"/>
+</p>
+
+> [!TIP]
+> Na próxima vez que abrir, o app volta com a última planilha que estava em uso.
+
+<br/>
+
+## Usar outra planilha
+
+Dá para conectar mais de uma. Clique em **Usar** na que você quer.
+
+<p align="center">
+    <img width=80% alt="Botão Usar" src="images/sheet-7-use.png"/>
+</p>
+
+**Renomear** e **Remover** mudam só o app. A planilha no Google continua igual.
+
+<br/>
 
 ## O que a planilha precisa ter
 
-- **Compartilhamento** com a conta do certificado, que aparece em **Configurações**, na parte de **Segurança**:
-  - **Leitor** basta para consultar Produtos e Entregas
-  - **Editor** é necessário para enviar vendas para a Meta
-- **Aba Cadastro**, com os títulos das colunas na primeira linha
-- **Coluna Data**, com a data de entrega. O título "Data postagem" também funciona
-- **Para a Meta:** as colunas **Pedido**, **Meta Status** e **Meta Dt Envio**
+### Compartilhamento com a conta do certificado
+
+É o e-mail que aparece em **Configurações**. No Google, compartilhe a planilha com ele.
+
+<p align="center">
+    <img width=80% alt="Conta do certificado" src="images/sheet-8-account.png"/>
+</p>
+
+| Para | Permissão |
+|---|---|
+| Consultar Produtos e Entregas | **Leitor** |
+| Enviar vendas para a Meta | **Editor** |
+
+### Aba e colunas
+
+- A aba **Cadastro**, com os títulos na primeira linha
+- A coluna **Data**, com a data de entrega
+- Para a Meta: **Pedido**, **Meta Status** e **Meta Dt Envio**
 
 > [!CAUTION]
 > Não renomeie a aba nem os títulos das colunas. Em alguns casos o app não avisa: a informação só aparece vazia.
 
-> [!NOTE]
-> Criou uma coluna com o app aberto? Feche e abra o app para ele ler a planilha certo.
-
+----
 ## Não funcionou?
-
 Veja [problemas com a planilha](errors.md#planilha).

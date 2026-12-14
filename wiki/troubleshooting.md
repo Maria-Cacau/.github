@@ -15,6 +15,12 @@ Ajuda muito incluir:
 - A mensagem e o código do erro
 - O que você estava fazendo quando aconteceu
 
+A versão fica aqui:
+
+<p align="center">
+    <img width=80% alt="Versão do app no rodapé" src="images/version.png"/>
+</p>
+
 ## 2. Avise a equipe
 
 Se for urgente, mande o link do que você abriu. Assim a conversa fica num lugar só.

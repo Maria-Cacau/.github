@@ -14,16 +14,41 @@ Veja [o que a planilha precisa ter](sheets-setup.md#o-que-a-planilha-precisa-ter
 
 ## Como enviar
 
-1. No menu da esquerda, abra **Meta**.
-2. Digite o **Número do pedido** e clique em **Buscar**.
-3. Confira os dados na tela.
-4. Clique em **Enviar para a Meta**.
+### 1. Menu > Meta
 
 <p align="center">
-    <img width=80% alt="Pedido pronto para enviar" src="images/meta-ready.png"/>
+    <img width=80% alt="Menu com Meta em destaque" src="images/meta-1-menu.png"/>
 </p>
 
-O resultado fica anotado na planilha.
+### 2. Número do pedido > Buscar
+
+<p align="center">
+    <img width=80% alt="Número do pedido e botão Buscar" src="images/meta-2-search.png"/>
+</p>
+
+### 3. Confira a situação e os dados
+
+A faixa colorida diz se dá para enviar. Veja [o que cada situação quer dizer](#o-que-a-situação-quer-dizer).
+
+<p align="center">
+    <img width=80% alt="Situação do pedido" src="images/meta-3-check.png"/>
+</p>
+
+### 4. Enviar para a Meta
+
+<p align="center">
+    <img width=80% alt="Botão Enviar para a Meta" src="images/meta-4-send.png"/>
+</p>
+
+### 5. Pronto
+
+A faixa mostra a data do envio, e o resultado fica anotado na planilha.
+
+<p align="center">
+    <img width=80% alt="Pedido enviado" src="images/meta-5-sent.png"/>
+</p>
+
+<br/>
 
 ## O que a situação quer dizer
 

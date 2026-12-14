@@ -30,19 +30,37 @@ Depois, [configure o certificado](credentials-setup.md) e [conecte a planilha](s
 
 A partir da versão 6, o próprio app avisa quando há versão nova.
 
-<p align="center">
-    <img width=80% alt="Aviso de nova atualização" src="images/update-available.png"/>
-</p>
+### 1. Baixar agora
 
-1. Clique em **Baixar agora**. Dá para continuar usando o app enquanto baixa.
-2. Quando terminar, clique em **Atualizar agora**. O app fecha e abre sozinho, já na versão nova.
+Dá para continuar usando o app enquanto baixa.
 
 <p align="center">
-    <img width=80% alt="Versão pronta para instalar" src="images/update-ready.png"/>
+    <img width=80% alt="Botão Baixar agora" src="images/update-1-available.png"/>
 </p>
 
-- **Não é uma boa hora?** Clique em **Depois**. O aviso continua no rodapé.
-- **Quer procurar por conta própria?** Em **Configurações**, clique em **Verificar atualizações**.
-- **Tem uma consulta ou um envio em andamento?** O app espera terminar antes de atualizar.
+### 2. Atualizar agora
 
+O app fecha e abre sozinho, já na versão nova.
+
+<p align="center">
+    <img width=80% alt="Botão Atualizar agora" src="images/update-2-ready.png"/>
+</p>
+
+### Clicou em Depois?
+
+O aviso continua no rodapé. Clique nele quando quiser.
+
+<p align="center">
+    <img width=80% alt="Aviso de atualização no rodapé" src="images/update-3-footer.png"/>
+</p>
+
+### Procurar por conta própria
+
+**Menu > Configurações > Verificar atualizações**
+
+<p align="center">
+    <img width=80% alt="Botão Verificar atualizações" src="images/update-4-check.png"/>
+</p>
+
+----
 Não baixou ou não instalou? Veja [problemas com a atualização](errors.md#atualização).

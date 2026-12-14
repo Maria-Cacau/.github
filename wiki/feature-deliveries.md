@@ -1,32 +1,49 @@
 # Entregas
 
-Mostra as entregas de um dia, separadas por transportadora, e quem ainda não terminou de pagar. Assim dá para falar com o cliente antes de enviar.
+Mostra as entregas de um dia e quem ainda não terminou de pagar. Assim dá para falar com o cliente antes de enviar.
 
-> [!NOTE]
-> Antes de usar, [configure o certificado](credentials-setup.md) e [conecte a planilha](sheets-setup.md).
+> [!WARNING]
+> Antes, faça as [configurações iniciais](Home.md#primeira-vez-no-computador).
+
+- [Como consultar](#como-consultar)
+- [Copiar ou salvar](#copiar-ou-salvar)
+
+<br/>
 
 ## Como consultar
 
-1. No menu da esquerda, abra **Entregas**.
-2. Escolha a **Data**. O dia de hoje já vem preenchido.
-3. Clique em **Consultar**.
+### 1. Menu > Entregas
 
 <p align="center">
-    <img width=80% alt="Entregas do dia com um pagamento pendente" src="images/deliveries.png"/>
+    <img width=80% alt="Menu com Entregas em destaque" src="images/deliveries-1-menu.png"/>
 </p>
 
-## O que aparece
+### 2. Escolha a data > Consultar
 
-- **Total de entregas**, **Pag. pendentes** e **Transportadoras** do dia
-- **Por transportadora:** quantas entregas cada uma tem
-- **Pagamentos pendentes:** pedido, nome, contato e quanto falta pagar
+O dia de hoje já vem preenchido.
 
-Sem ninguém devendo, aparece **Sem nenhuma pendência**.
+<p align="center">
+    <img width=80% alt="Data e botão Consultar" src="images/deliveries-2-query.png"/>
+</p>
 
-## Copiar, salvar e limpar
+### 3. Pronto
 
-- **Copiar** leva o resumo em texto, para colar onde quiser.
-- **Salvar** guarda o mesmo texto num arquivo `.txt`.
-- **Limpar** apaga o resultado da tela.
+No topo ficam os totais do dia e as entregas por transportadora. Em **Pagamentos pendentes**, quem ainda precisa pagar, com o contato e o valor.
 
-Apareceu uma mensagem? Veja [mensagens de erro](errors.md).
+<p align="center">
+    <img width=80% alt="Entregas do dia com pagamentos pendentes" src="images/deliveries-3-result.png"/>
+</p>
+
+<br/>
+
+## Copiar ou salvar
+
+**Copiar** leva o resumo em texto, para colar onde quiser. **Salvar** guarda o mesmo texto em um arquivo.
+
+<p align="center">
+    <img width=80% alt="Botões Copiar e Salvar" src="images/deliveries-4-copy.png"/>
+</p>
+
+----
+## Não funcionou?
+Veja [mensagens de erro](errors.md).
