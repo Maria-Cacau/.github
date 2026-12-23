@@ -8,46 +8,26 @@
     <a href="https://linktr.ee/mariacacau_oficial">orçamento</a>
 </p>
 
-## Sobre
+A **Maria Cacau** faz chocolates e doces finos para datas especiais. Aqui ficam os sistemas que apoiam a operação.
 
-A **Maria Cacau** é uma empresa especializada em chocolates e doces finos, com foco em entregas personalizadas para datas especiais.
+## MC Consultas
 
-Este espaço centraliza o suporte e a documentação dos sistemas internos desenvolvidos para apoiar a operação.
+App para Windows que lê a planilha de pedidos, mostra quanto produzir e as entregas do dia, e envia vendas para a Meta.
 
-</br>
+<p align="center"><img width="97%" src="../images/demo.gif" alt="Uso do app: resumo de produtos, entregas do dia e configurações"/></p>
 
-## App — MC Consultas
+[Baixar](https://github.com/Maria-Cacau/Maria-Cacau-App/releases/latest) ·
+[Ajuda](https://maria-cacau.github.io/Maria-Cacau-App/) ·
+[Reportar um problema](https://github.com/Maria-Cacau/.github/issues/new/choose)
 
-<p align="center">
-    <img width=97% src="../images/demo-v4.gif"/>
-</p>
+## Projetos
 
-App desktop para gestão de pedidos e entregas. Lê diretamente a planilha Google Sheets e gera resumos de:
-
-- **Produtos**: contagem de itens por período
-- **Entregas**: resumo diário com inadimplências
-- **Validação do CPF**: validação matemática do CPF
-
-<table>
-    <tr>
-        <th align="left">Plataformas</th>
-        <td>
-            <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS"/>
-            <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" alt="Windows"/>
-        </td>
-    </tr>
-    <tr>
-        <th align="left">Última versão</th>
-        <td><a href="https://github.com/Maria-Cacau/Maria-Cacau-App/releases">Releases</a></td>
-    </tr>
-    <tr>
-        <th align="left">Documentação</th>
-        <td><a href="https://github.com/Maria-Cacau/.github/wiki">Wiki</a></td>
-    </tr>
-    <tr>
-        <th align="left">Reportar problema</th>
-        <td><a href="https://github.com/Maria-Cacau/.github/issues/new/choose">Abrir chamado</a></td>
-    </tr>
-</table>
-
-</br>
+| Projeto | O que é |
+|---|---|
+| [Maria-Cacau-App](https://github.com/Maria-Cacau/Maria-Cacau-App) | O app, em Python e PyQt6 |
+| [MC-Backend](https://github.com/Maria-Cacau/MC-Backend) | As regras de pedidos, entregas e vendas que o app usa |
+| [MC-DesignSystem](https://github.com/Maria-Cacau/MC-DesignSystem) | Os componentes visuais do app |
+| [MC-Assets](https://github.com/Maria-Cacau/MC-Assets) | Imagens, ícones e fontes da marca |
+| [Maria-Cacau-Docs](https://github.com/Maria-Cacau/Maria-Cacau-Docs) | Arquitetura, padrões de código e fluxo de trabalho |
+| [Maria-Cacau-Actions](https://github.com/Maria-Cacau/Maria-Cacau-Actions) | O CI e as releases de todos os repositórios |
+| [Maria-Cacau-AI](https://github.com/Maria-Cacau/Maria-Cacau-AI) | Plugin do Claude Code para trabalhar nos projetos |
